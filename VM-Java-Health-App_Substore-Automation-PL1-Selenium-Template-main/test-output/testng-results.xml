@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="15" passed="0" failed="0" skipped="15">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-16T22:27:18 IST" name="Suite" finished-at="2025-09-16T22:27:25 IST" duration-ms="6505">
+    <groups>
+      <group name="sanity">
+        <method signature="substore_testcase.verifySubstoreCounterSubModule()[pri:1, instance:testcases.substore_testcase@100f9bbe]" name="verifySubstoreCounterSubModule" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifySubstoreSubModules()[pri:2, instance:testcases.substore_testcase@100f9bbe]" name="verifySubstoreSubModules" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifySubstoreModule()[pri:3, instance:testcases.substore_testcase@100f9bbe]" name="verifySubstoreModule" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifySubstoreSubModule()[pri:4, instance:testcases.substore_testcase@100f9bbe]" name="verifySubstoreSubModule" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifyAllSubstoreModulesAreDisplayedInSublist()[pri:5, instance:testcases.substore_testcase@100f9bbe]" name="verifyAllSubstoreModulesAreDisplayedInSublist" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifyNavigationBetweenSubmodules()[pri:6, instance:testcases.substore_testcase@100f9bbe]" name="verifyNavigationBetweenSubmodules" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.takingScreenshotOfCurrentPage()[pri:7, instance:testcases.substore_testcase@100f9bbe]" name="takingScreenshotOfCurrentPage" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifyInventoryRequisitionSection()[pri:8, instance:testcases.substore_testcase@100f9bbe]" name="verifyInventoryRequisitionSection" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifyCreateRequisitionButton()[pri:9, instance:testcases.substore_testcase@100f9bbe]" name="verifyCreateRequisitionButton" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifyDateRangeFilterFunctionality()[pri:10, instance:testcases.substore_testcase@100f9bbe]" name="verifyDateRangeFilterFunctionality" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.VerifyDateRangeButton()[pri:11, instance:testcases.substore_testcase@100f9bbe]" name="VerifyDateRangeButton" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifyFilterByStoreFunctionality()[pri:12, instance:testcases.substore_testcase@100f9bbe]" name="verifyFilterByStoreFunctionality" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifyInventoryRequisitionRadioButtonSection()[pri:13, instance:testcases.substore_testcase@100f9bbe]" name="verifyInventoryRequisitionRadioButtonSection" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifyRecordsAreFilteredAccordingToSearchData()[pri:14, instance:testcases.substore_testcase@100f9bbe]" name="verifyRecordsAreFilteredAccordingToSearchData" class="testcases.substore_testcase"/>
+        <method signature="substore_testcase.verifyPrintModalIsOpenedIfUserSelectsViewButton()[pri:15, instance:testcases.substore_testcase@100f9bbe]" name="verifyPrintModalIsOpenedIfUserSelectsViewButton" class="testcases.substore_testcase"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2025-09-16T22:27:18 IST" name="Test" finished-at="2025-09-16T22:27:25 IST" duration-ms="6505">
+      <class name="testcases.substore_testcase">
+        <test-method is-config="true" signature="initBrowser(java.lang.String,java.lang.String)[pri:0, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:18 IST" name="initBrowser" finished-at="2025-09-16T22:27:18 IST" duration-ms="21" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initBrowser -->
+        <test-method signature="verifySubstoreCounterSubModule()[pri:1, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:19 IST" name="verifySubstoreCounterSubModule" description="Precondition: User should be logged in and on the healthapp section
+1. Login in the healthapp application
+2. Scroll down menu till Substore
+3. Click on the Substore4. SubStore module should be present" finished-at="2025-09-16T22:27:19 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySubstoreCounterSubModule -->
+        <test-method signature="verifySubstoreSubModules()[pri:2, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:19 IST" name="verifySubstoreSubModules" description="1. Login in the healthapp application
+2. Click on the substore 
+3. &quot;Select your Substore&quot; pop up 4. Expected value that should be present in &quot;Select your Substore&quot; modal
+Expected sub-modals button:  Accounts,male ward SubStore,SubStore1,SubStore1" finished-at="2025-09-16T22:27:19 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySubstoreSubModules -->
+        <test-method signature="verifySubstoreModule()[pri:3, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:20 IST" name="verifySubstoreModule" description="Precondition: User should be logged in and on the Verification section\n&quot;
+	+ &quot;1. Click on the Inventory Module
+	+ &quot;2. Hover over on module signout button and get text3. Verify text To change, you can always click here." finished-at="2025-09-16T22:27:20 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySubstoreModule -->
+        <test-method signature="verifySubstoreSubModule()[pri:4, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:20 IST" name="verifySubstoreSubModule" description="Pre condition: User should be logged in and it is on SubStore module
+1. Login in the healthapp application
+2. Click on the Substore
+3. &quot;Select your Substore&quot; pop up 
+4. Click on &quot;Account&quot; sub-modal
+5. Click on the &quot;Inventory&quot; sub-module
+6. Click on&quot; Pharmacy&quot; sub-module
+7. All sub-modules should be displayed correctly.
+8. Expected Sub modules are : Pharmacy, Inventory" finished-at="2025-09-16T22:27:20 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySubstoreSubModule -->
+        <test-method signature="verifyAllSubstoreModulesAreDisplayedInSublist()[pri:5, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:21 IST" name="verifyAllSubstoreModulesAreDisplayedInSublist" description="Pre condition: User should be logged in and it is on SubStore module
+1. Click on the SubStore Module drop-down arrow   
+2. Click on Inventory module. Expected Sub modules are : Stock, Inventory Requisition, Consumption, Reports, Patient Consumption,Return" finished-at="2025-09-16T22:27:21 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllSubstoreModulesAreDisplayedInSublist -->
+        <test-method signature="verifyNavigationBetweenSubmodules()[pri:6, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:21 IST" name="verifyNavigationBetweenSubmodules" description="Pre condition: User should be logged in 
+1. Click on the Substore Module drop-down arrow2. Verify navigation between sub-modules" finished-at="2025-09-16T22:27:21 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNavigationBetweenSubmodules -->
+        <test-method signature="takingScreenshotOfCurrentPage()[pri:7, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:22 IST" name="takingScreenshotOfCurrentPage" description="Under Substore module &gt; INventory Section&quot;
+			+ &quot;Take the screenshot of the current page" finished-at="2025-09-16T22:27:22 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takingScreenshotOfCurrentPage -->
+        <test-method signature="verifyInventoryRequisitionSection()[pri:8, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:22 IST" name="verifyInventoryRequisitionSection" description="Pre condition: User should be logged in and it is on SubStore module
+1. Click on the SubStore module drop-down arrow 
+2. Click on Inventory sub-module
+3. Click on Inventory Requisition section" finished-at="2025-09-16T22:27:22 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInventoryRequisitionSection -->
+        <test-method signature="verifyCreateRequisitionButton()[pri:9, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:22 IST" name="verifyCreateRequisitionButton" description="Pre condition: User should be logged in and it is on Inventory sub-module
+1. Click on &quot;Inventory Requisition&quot; section
+2. Click on &quot;Create Requisition&quot; button
+3. Click on &quot;Target Inventory &quot; field and Select &quot;GENERAL-INVENTORY&quot; option
+4. Click on &quot;Item Category&quot; drop down and select &quot; Consumables&quot;  option
+5. Enter &quot;tissue&quot; in ItemName field
+6. Enter the &quot;Required Quantity&quot; field 
+7. Click on &quot;Request&quot; button
+8. Click on &quot;Close&quot; icon
+9. Verify popup message Requisition is Generated and Saved" finished-at="2025-09-16T22:27:22 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCreateRequisitionButton -->
+        <test-method signature="verifyDateRangeFilterFunctionality()[pri:10, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:23 IST" name="verifyDateRangeFilterFunctionality" description="Pre condition: User should be logged in and it is on Inventory Sub-module
+1. Navigate to &quot;Inventory Requisition&quot; section
+2. Click on the &quot;From&quot; date and select the &quot;Jan 2022&quot; date
+3. Click on the &quot;To&quot; date and Select &quot;Current date&quot; 
+4. Click on &quot;OK&quot; button
+5. The &#039;Date&#039; column date must fall within the selected date " finished-at="2025-09-16T22:27:23 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDateRangeFilterFunctionality -->
+        <test-method signature="VerifyDateRangeButton()[pri:11, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:23 IST" name="VerifyDateRangeButton" description="Pre condition: User should be logged in and it is on Inventory sub-module &gt; List Request section 
+1. Click on the data range button. 
+2. select &quot;one week&quot; option from the drop down." finished-at="2025-09-16T22:27:23 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyDateRangeButton -->
+        <test-method signature="verifyFilterByStoreFunctionality()[pri:12, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:23 IST" name="verifyFilterByStoreFunctionality" description="Pre condition: User should be logged in and it is on Inventory sub-module
+1. Navigate to &quot;Inventory Requisition&quot; section
+2. Select option ar per the choice" finished-at="2025-09-16T22:27:23 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFilterByStoreFunctionality -->
+        <test-method signature="verifyInventoryRequisitionRadioButtonSection()[pri:13, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:24 IST" name="verifyInventoryRequisitionRadioButtonSection" description="Pre condition: User should be logged in and it is on Inventory sub-module
+1. Naviaget to &quot;Inventory Requisition&quot; section
+2. Select &quot;Pending&quot; radio button
+3. Select &quot;Complete&quot; radio button
+4. Select &quot;Canceled&quot; radio button
+5. Select &quot;Withdrawn&quot; radio button
+6. Select &quot;All&quot; radio button
+7. Ensure that all radio buttons in the &quot;List by Requisition Status&quot; field are functional and clickable." finished-at="2025-09-16T22:27:24 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInventoryRequisitionRadioButtonSection -->
+        <test-method signature="verifyRecordsAreFilteredAccordingToSearchData()[pri:14, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:24 IST" name="verifyRecordsAreFilteredAccordingToSearchData" description="Pre condition: User should be logged in and it is on Inventory sub-module
+1. Naviagte to the &quot;Inventory Requisition&quot; section
+2. Click on &quot;all&quot; radio button
+3. Enter the pending keyword in the search bar.
+4. Record should be present as per the entered keyword" finished-at="2025-09-16T22:27:24 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRecordsAreFilteredAccordingToSearchData -->
+        <test-method signature="verifyPrintModalIsOpenedIfUserSelectsViewButton()[pri:15, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:25 IST" name="verifyPrintModalIsOpenedIfUserSelectsViewButton" description="Pre condition: User should be logged in and it is on Inventory sub-module &gt; List Request section 
+1. Navigate to &quot; Inventory Requisition&quot; section 
+2.  Click on &quot;View&quot; button of the specfic record.
+3. Click on &quot;Close&quot; icon button
+4. After Clicking &quot;View&quot; button, &quot;REQUISITION DETAILS PRINT&quot; page should pop up and by Clicking on close icon, user should navigate back to the Inventory Requisition page " finished-at="2025-09-16T22:27:25 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[Can't open workbook - unsupported file type: UNKNOWN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: Can't open workbook - unsupported file type: UNKNOWN
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:228)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:185)
+at coreUtilities.utils.FileOperations.readJson(FileOperations.java:45)
+at testcases.substore_testcase.initBrowser(substore_testcase.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPrintModalIsOpenedIfUserSelectsViewButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.substore_testcase@100f9bbe]" started-at="2025-09-16T22:27:25 IST" name="tearDown" finished-at="2025-09-16T22:27:25 IST" duration-ms="2" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.quit()" because "this.driver" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.quit()" because "this.driver" is null
+at coreUtilities.testbase.TestBase.browserTearDown(TestBase.java:111)
+at testcases.substore_testcase.tearDown(substore_testcase.java:243)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassConfigurations(TestMethodWorker.java:229)
+at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassMethods(TestMethodWorker.java:215)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:131)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.substore_testcase -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
